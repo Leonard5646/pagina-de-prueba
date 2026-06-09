@@ -1,0 +1,307 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: whitesmoke;
+}
+
+/* ----------------------------------- */
+/* VARIABLES DE COLOR (Tierra y Canto) */
+/* ----------------------------------- */
+
+:root {
+    --color-principal-pastel: #f36f4d;
+    --color-principal-oscuro: #fa955a;
+    --color-fondo-suave: lightgray;
+    --color-fondo-blanco: white;
+    --color-texto-principal: black;
+    --color-titulo-oscuro: rgb(44, 44, 228);
+    --sombra-suave: 0 4px 8px darkgray;
+    --sombra-media: 0 6px 12px darkgray;
+}
+
+/* ----------------------------------- */
+/* ESTILOS DEL ENCABEZADO (HEADER) */
+/* ----------------------------------- */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: var(--color-titulo-oscuro);
+    color: white;
+    box-shadow: 0 2px 4px darkgray;
+}
+
+.logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+/* ================================================= */
+/* ESTILO DE BANNER PRINCIPAL */
+/* ================================================= */
+
+.banner-hero {
+    position: relative;
+    width: 100%;
+    height: 70vh;
+    margin: 0;
+    background-image: url("imagen1.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.50);
+    z-index: 1;
+}
+
+/* ================================================= */
+/* ESTILOS DEL CONTENIDO (Centrado y Texto) */
+/* ================================================= */
+
+.contenido {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    max-width: 90%;
+}
+
+.contenido h1, .contenido p {
+    color: white;
+    text-shadow: 1px 1px 4px darkgray;
+    margin: 0 auto 15px auto;
+}
+
+.contenido h1 {
+    font-size: 3em;
+}
+
+.slogan-texto {
+    font-style: italic;
+    color: rgb(0, 26, 255);
+    border-bottom: 1px solid rgb(0, 47, 255);
+    padding-bottom: 5px;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: orange;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    box-shadow: 0 4px 6px darkgray;
+}
+
+.cta-button:hover {
+    background-color: orange;
+}
+
+.hero .slogan-texto {
+    font-size: 1.25em;
+    font-style: italic;
+    font-weight: 600;
+    color: var(--color-titulo-oscuro);
+    margin-top: -10px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid var(--color-titulo-oscuro);
+    padding-bottom: 10px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ----------------------------------- */
+/* ESTILOS DEL BOTÓN (CALL TO ACTION) */
+/* ----------------------------------- */
+
+.cta-button {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: var(--color-titulo-oscuro);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: var(--sombra-suave);
+}
+
+.cta-button:hover {
+    background-color: var(--color-principal-oscuro);
+    box-shadow: var(--sombra-media);
+}
+
+/* ----------------------------------- */
+/* ESTILOS GENERALES DE SECCIÓN */
+/* ----------------------------------- */
+
+.content-section {
+    padding: 80px 50px;
+    text-align: center;
+    min-height: 500px;
+    margin: 30px 0;
+    background-color: var(--color-fondo-blanco);
+    box-shadow: var(--sombra-suave);
+    border-radius: 10px;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.grey-background {
+    background-color: var(--color-fondo-suave);
+}
+
+.content-section h2 {
+    font-size: 2.5em;
+    color: var(--color-titulo-oscuro);
+    margin-bottom: 30px;
+}
+
+/* ----------------------------------- */
+/* ESTILOS ESPECÍFICOS DE MISIÓN Y VISIÓN */
+/* ----------------------------------- */
+
+.recursos-contenido {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.recursos-contenido p,
+.content-section p {
+    text-align: justify;
+    display: inline-block;
+    max-width: 100%;
+    margin: 0 auto 15px auto;
+}
+
+#recursos h3 {
+    margin-bottom: 10px;
+    margin-top: 25px;
+}
+
+#recursos .recursos-contenido h3:first-child {
+    margin-top: 0;
+}
+
+footer {
+    background-color: var(--color-titulo-oscuro);
+    color: white;
+    padding: 30px 50px;
+    font-size: 0.85em;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-info p {
+    margin: 5px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: color 0.25s ease;
+}
+
+.footer-links a:hover {
+    color: var(--color-titulo-oscuro);
+}
+
+@media (max-width: 768px) {
+    header, .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero .eslogan {
+        font-size: 1.25em;
+        padding: 0 10px 10px 10px;
+    }
+    .nav-links {
+        margin-top: 10px;
+    }
+    .nav-links li {
+        padding: 5px 0;
+    }
+    .footer-content {
+        gap: 15px;
+    }
+    .content-section {
+        padding: 40px 20px;
+        margin: 15px auto;
+    }
+    .content-section img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+@media (max-width: 900px) {
+    .g-item {
+        flex: 0 0 calc(50% - 10px);
+    }
+}
+
+@media (max-width: 520px) {
+	.galeria-grid {
+        padding-left: 10px; padding-right: 10px;
+    }
+	.g-item {
+        flex: 0 0 100%;
+    }
+    .g-item img {
+        height: 200px;
+    }
+    .mapa {
+        width: 100%;
+        max-width: 100%;
+        aspect-ratio: 1 / 1;
+        overflow: hidden;
+        margin: 0 auto 20px auto;
+    }
+    .mapa iframe {
+        width: 100%;
+        height: 100%;
+    }
+    .g-prev-global, .g-next-global {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+        top: 60%;
+    }
+    .g-prev-global {
+        left: 0px;
+    }
+    .g-next-global {
+        right: 0px;
+    }
+}
